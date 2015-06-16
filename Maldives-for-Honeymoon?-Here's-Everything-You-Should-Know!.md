@@ -2,7 +2,7 @@ Maldives has been one of the most ordinary areas being visited by a lot of coupl
 
 Having an Maldives honeymoon should be on your own checklist, but it's not actually as simple as what you presume. If you can manage it, when you're intending to stay in Maldives, the very first thing which you must do is check. Yes, having honeymoon in Maldives could be extremely pricey and you've got to prepare your budget for this. But you can be rest assured the encounter you'll get is worth the price you are going to invest on it. Click here **[a fantastic read](http://www.luxportation.co.uk/holidays/all-inclusive-deals/barbados/)** about Italy Honeymoon packages.
 
-!https://italyholidaysideas.files.wordpress.com/2015/04/boutique-hotel-4.jpg!
+![Italy Honeymoon](https://italyholidaysideas.files.wordpress.com/2015/04/boutique-hotel-4.jpg)
 
 Everything in the place is truly charming and you can only locate it there. That's one of the significant reasons why many people will pick this above any other area out there. There are also a lot of resorts and other accommodations you can consider for your stay, and you will manage to discover the cheapest or the most expensive depending on your own inclinations and needs.
 
